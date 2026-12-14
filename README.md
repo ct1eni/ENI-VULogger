@@ -40,6 +40,7 @@ O ENI‑VULogger é uma aplicação gratuita destinada à participação dos Rad
 ## Screenshot
 
 <img width="1306" height="635" alt="image" src="https://github.com/user-attachments/assets/d2e0f59d-3059-457c-801f-46f846df2cb0" />
+<img width="1306" height="635" alt="image" src="main_window_stretch.PNG" />
 <img width="1306" height="635" alt="image" src="main_window_large.PNG" />
 
 
