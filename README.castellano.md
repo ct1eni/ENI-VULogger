@@ -33,6 +33,8 @@ Aunque el proyecto todavía se encuentra en fase de desarrollo, evoluciona conti
 
 ## Captura de pantalla
 
+<img width="1306" height="635" alt="image" src="main_window_large.PNG" />
+
 <img width="1306" height="635" alt="image" src="https://github.com/user-attachments/assets/e42a8935-1523-418c-84fb-fddbb03fdc90" />
 
 ## Compatibilidad
