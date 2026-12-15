@@ -20,9 +20,14 @@ ENI-VULogger is a free application designed for amateur radio operators particip
 - Extend CAT control with Hamlib
 - LOTW, ClubLog, eQSL, QRZ platforms upload.
 
-## Screenshot
+## Screenshots
 
-<img width="1306" height="635" alt="image" src="https://github.com/user-attachments/assets/fb464b96-97de-4028-8458-6fc54526552c" />
+Standard layout:
+<img width="1306" height="635" alt="image" src="main_window_large.PNG" />
+
+Alternative layout:
+<img width="1306" height="635" alt="image" src="main_window_stretch.PNG" />
+
 
 ## Compatibility
 
